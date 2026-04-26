@@ -1,0 +1,220 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f8fc;
+  --foreground: #1e293b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-prompt);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-prompt), "Inter", "Noto Sans Thai", sans-serif;
+}
+
+* {
+  border-color: rgba(236, 204, 224, 0.85);
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+  transition-duration: 180ms;
+  transition-timing-function: ease;
+}
+
+input,
+select,
+textarea {
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #e6007e;
+  box-shadow: 0 0 0 3px rgba(230, 0, 126, 0.16);
+}
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --brand: #e6007e;
+  --brand-soft: #ffedf7;
+  --brand-dark: #9f0057;
+  --bg: #fff7fb;
+  --text: #171717;
+  --muted: #6b7280;
+  --card: rgba(255, 255, 255, 0.82);
+}
+
+* {
+  font-family: "Prompt", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(230, 0, 126, 0.18), transparent 32%),
+    radial-gradient(circle at top right, rgba(255, 120, 190, 0.16), transparent 35%),
+    linear-gradient(135deg, #fff7fb 0%, #ffffff 45%, #fff0f8 100%);
+}
+
+main,
+.page,
+.container {
+  animation: fadeUp 0.45s ease both;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.03em;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 700;
+  background: linear-gradient(90deg, #e6007e, #ff5ab3, #8b0054);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+button,
+a[href],
+.btn {
+  transition: all 0.2s ease;
+}
+
+button {
+  border-radius: 14px !important;
+  font-weight: 600;
+  box-shadow: 0 10px 24px rgba(230, 0, 126, 0.16);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(230, 0, 126, 0.25);
+}
+
+button[type="submit"],
+.primary-button {
+  background: linear-gradient(135deg, #e6007e, #ff4fab) !important;
+  color: white !important;
+  border: none !important;
+}
+
+input,
+select,
+textarea {
+  border-radius: 14px !important;
+  border: 1px solid rgba(230, 0, 126, 0.18) !important;
+  background: rgba(255, 255, 255, 0.86) !important;
+  transition: all 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none !important;
+  border-color: #e6007e !important;
+  box-shadow: 0 0 0 4px rgba(230, 0, 126, 0.12) !important;
+}
+
+form,
+.card,
+.task-card,
+section,
+table {
+  background: var(--card);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(230, 0, 126, 0.12);
+  border-radius: 24px !important;
+  box-shadow:
+    0 20px 60px rgba(230, 0, 126, 0.08),
+    0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+form {
+  padding: 24px !important;
+}
+
+table {
+  overflow: hidden;
+}
+
+tr {
+  transition: background 0.2s ease;
+}
+
+tr:hover {
+  background: rgba(230, 0, 126, 0.04);
+}
+
+.badge,
+.status,
+.priority {
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.badge-todo,
+.status-todo {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.badge-doing,
+.status-doing {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.badge-waiting,
+.status-waiting {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.badge-done,
+.status-done {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.badge-high,
+.priority-high {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.badge-medium,
+.priority-medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge-low,
+.priority-low {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
